@@ -1,5 +1,5 @@
 {% set name = "jsonyx" %}
-{% set version = "2.6.0" %}
+{% set version = "2.7.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: d7932a30ac3829db8ae0709a5ec33b11eb9d6950240102b844fa1da8d1ea0f9c
+  sha256: 7c9233ca58221d7016d27721fa5a87f8082da8c7e023650fb4c02f3801d2d41d
 
 build:
   skip: true  # [py<38]
